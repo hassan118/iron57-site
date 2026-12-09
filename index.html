@@ -3,13 +3,14 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LumSina</title>
+<title>Iron57</title>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <style>
   :root {
     --bg: #0a0a0b;
     --fg: #f4f4f5;
     --muted: #8a8a92;
-    --accent: #6ee7b7;
+    --accent: #fb923c;
     --line: #1e1e22;
   }
   * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -58,6 +59,7 @@
     transition: color 0.15s ease;
   }
   nav .links a:hover { color: var(--fg); }
+  nav .links a { white-space: nowrap; }
 
   /* Hero */
   .hero {
@@ -130,28 +132,26 @@
   }
 
 
-  /* --- LUM logo: gradient U swapped into the wordmark --- */
-  .wm { white-space: nowrap; }
-  .wm .u {
-    display: inline-block;
-    width: 0.7817em;
-    height: 0.7817em;
-    margin-left: 0.1783em;
-    margin-right: 0.1270em;
-    vertical-align: -0.0554em;
+  /* --- Iron57 logo: hexagon with an I-beam, then the wordmark --- */
+  .wm { white-space: nowrap; display: inline-flex; align-items: center; gap: 0.26em; }
+  .wm .mark { display: block; width: 0.94em; height: 0.94em; flex: none; }
+  .wm .mark svg { display: block; width: 100%; height: 100%; }
+  .wm .n {
+    background: linear-gradient(100deg, #F97316 0%, #FB923C 55%, #FBBF24 100%);
+    -webkit-background-clip: text; background-clip: text; color: transparent;
   }
-  .wm .u svg { display: block; width: 100%; height: 100%; }
 
   @media (max-width: 640px) {
     .tiles { grid-template-columns: 1fr; }
-    nav .links { gap: 18px; }
+    nav .links { gap: 14px; }
+    nav .links a { font-size: 13px; }
   }
 </style>
 </head>
 <body>
 
   <nav>
-    <a class="brand wm" href="#top" aria-label="LumSina">L<span class="u" aria-hidden="true"><svg viewBox="321 26 268 268"><defs><linearGradient id="ug_nav" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#244D9A"/><stop offset="52%" stop-color="#197CB4"/><stop offset="100%" stop-color="#10A7CF"/></linearGradient></defs><path d="M350 55V160C350 232 401 265 455 265C509 265 560 232 560 160V55" fill="none" stroke="url(#ug_nav)" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/><path d="M350 63V161C350 217 383 244 423 258" fill="none" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="11" stroke-linecap="round"/></svg></span>MSina</a>
+    <a class="brand wm" href="#top" aria-label="Iron57"><span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64"><defs><linearGradient id="ig_nav" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F97316"/><stop offset="55%" stop-color="#FB923C"/><stop offset="100%" stop-color="#FBBF24"/></linearGradient></defs><path d="M32 4.5L55.8 18.2V45.8L32 59.5L8.2 45.8V18.2Z" fill="none" stroke="url(#ig_nav)" stroke-width="5" stroke-linejoin="round"/><rect x="19" y="19.5" width="26" height="6.5" rx="1.6" fill="#F4F4F5"/><rect x="28.6" y="24" width="6.8" height="16" fill="#F4F4F5"/><rect x="19" y="38" width="26" height="6.5" rx="1.6" fill="#F4F4F5"/></svg></span><span>Iron<span class="n">57</span></span></a>
     <div class="links">
       <a href="#advantage">Advantage</a>
       <a href="#inspiration">Inspiration</a>
@@ -160,7 +160,7 @@
   </nav>
 
   <section class="hero" id="top">
-    <h1 class="wm" aria-label="LumSina">L<span class="u" aria-hidden="true"><svg viewBox="321 26 268 268"><defs><linearGradient id="ug_hero" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#244D9A"/><stop offset="52%" stop-color="#197CB4"/><stop offset="100%" stop-color="#10A7CF"/></linearGradient></defs><path d="M350 55V160C350 232 401 265 455 265C509 265 560 232 560 160V55" fill="none" stroke="url(#ug_hero)" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/><path d="M350 63V161C350 217 383 244 423 258" fill="none" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="11" stroke-linecap="round"/></svg></span>MSina</h1>
+    <h1 class="wm" aria-label="Iron57"><span class="mark" aria-hidden="true"><svg viewBox="0 0 64 64"><defs><linearGradient id="ig_hero" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#F97316"/><stop offset="55%" stop-color="#FB923C"/><stop offset="100%" stop-color="#FBBF24"/></linearGradient></defs><path d="M32 4.5L55.8 18.2V45.8L32 59.5L8.2 45.8V18.2Z" fill="none" stroke="url(#ig_hero)" stroke-width="5" stroke-linejoin="round"/><rect x="19" y="19.5" width="26" height="6.5" rx="1.6" fill="#F4F4F5"/><rect x="28.6" y="24" width="6.8" height="16" fill="#F4F4F5"/><rect x="19" y="38" width="26" height="6.5" rx="1.6" fill="#F4F4F5"/></svg></span><span>Iron<span class="n">57</span></span></h1>
     <p>A small model that can actually think.</p>
   </section>
 
@@ -193,7 +193,7 @@
     <p><a href="mailto:hi@lumsina.com" style="color:var(--fg);border-bottom:1px solid var(--accent);text-decoration:none;padding-bottom:2px;">hi@lumsina.com</a></p>
   </section>
 
-  <footer>© 2026 LumSina</footer>
+  <footer>© 2026 Iron57</footer>
 
 </body>
 </html>
